@@ -13,4 +13,4 @@ NASA PDS information can be pulled from:
 https://atmos.nmsu.edu/PDS/review/PDS4/msl_mmm_tau_bundle/data_derived/
 
 
-Use: Mars Optical Depth Final Project.ipynb is intended to be run sequentially, top to bottom. Required libraries are imported before there use in required in each cell, but see the enviornment.yml to verify the terminal is set up beforehand, and to know each version of the libraries used. 
+Use: Mars Optical Depth Final Project.ipynb is intended to be run sequentially, top to bottom. Required libraries are imported before there use in required in each cell, but see the enviornment.yml to verify the terminal is set up beforehand, and to know each version of the libraries used. Files are intended to be stored and opened in Jupyter Notebook, but can also be manipulated and viewed in VS Code and other editors capable of using ipynb files. 
